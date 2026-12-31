@@ -20,9 +20,9 @@ I love curry🍛
 
 # Latest note Posts
 <!-- NOTE-POST-LIST:START -->
+- [2026年振り返り](https://note.com/michimani/n/naf5d5fcd30eb)
 - [AI時代の弁護士相談](https://note.com/michimani/n/n85659b0ab742)
 - [macOS アプリを個人でリリースするまでにやったこと 〜 EXIF Extractor をつくった話](https://note.com/michimani/n/n2448f29f9b3a)
 - [2025年 雑多な振り返り](https://note.com/michimani/n/n855cfbc0357a)
 - [それ、あんまり、というかほとんどやったことなくてよくわからないので...](https://note.com/michimani/n/n3850fad84685)
-- [はじめてのスタートアップ、 Nstock で過ごした3ヶ月の振り返り](https://note.com/michimani/n/nf685943d3448)
 <!-- NOTE-POST-LIST:END -->
